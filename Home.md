@@ -6,8 +6,17 @@ Feel free to edit it and contribute.
 
 This [plugin](http://piwigo.org/ext/extension_view.php?eid=788) allow easy CDN integration on your web gallery [Piwigo](http://piwigo.org) highly customize.
 
+CDNPlus is an plugin for Piwigo that allows an easy integration with a Content Delivery Network (CDN).
+
+Incorporating a CDN with your website gives you several benefits, including the following:
+ * Faster Page Loads - Since most of your files will be served from a much closer location to your end-users, the speed in which your page loads will be greatly increased.
+ * Reduced Server Load - Since most of your files are no longer served by your own host, your server will be freed up to perform the basic tasks required of it.
+ * Handle More Visitors - Because of the improvements just mentioned and other factors, your website will be able to handle the strain of a much larger user base that it could otherwise.
+ * Higher SEO Rankings - Caused by the increase in performance to your site, something Google recently claimed effects SEO rankings.
+
 Try out a CDN with your website to experience these benefits and more.
-Here are some popular CDN providers that will work with CDN for Joomla!
+
+Here are some popular CDN providers that will work with CDN for Piwigo!
  * EdgeCast Networks
  * MaxCDN
  * CDNify
