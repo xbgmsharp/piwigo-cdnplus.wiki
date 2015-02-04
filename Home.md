@@ -12,7 +12,7 @@ Incorporating a CDN with your website gives you several benefits, including the 
  * Handle More Visitors - Because of the improvements just mentioned and other factors, your website will be able to handle the strain of a much larger user base that it could otherwise.
  * Higher SEO Rankings - Caused by the increase in performance to your site, something Google recently claimed effects SEO rankings.
 
-Try out a CDN with your website to experience these benefits and more.
+You can read more about CDN on the [CDN Wikipedia page](https://en.wikipedia.org/wiki/Content_delivery_network) and [use this link](http://www.cdnplanet.com/) to help you select the right CDN.
 
 Here are some popular CDN providers that will work with CDN for Piwigo!
  * EdgeCast Networks
@@ -26,6 +26,8 @@ Here are some popular CDN providers that will work with CDN for Piwigo!
 
 ## Admin panel
 CDNPlus does not provide any CDN service. It provide only a integration with CDN.
+
+![Sample Admin panel](https://github.com/xbgmsharp/piwigo-cdnplus/wiki/Piwigo_CDNPlus_Admin_panel.png)
 
 **Enabled CDN**: You first need to enable the plugin before configuring your host.
 
