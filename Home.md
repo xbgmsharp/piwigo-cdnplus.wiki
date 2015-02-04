@@ -15,7 +15,7 @@ Incorporating a CDN with your website gives you several benefits, including the 
 You can read more about CDN on the [CDN Wikipedia page](https://en.wikipedia.org/wiki/Content_delivery_network) and [use this link](http://www.cdnplanet.com/) to help you select the right CDN.
 
 Here are some popular CDN providers that will work with CDN for Piwigo!
- * EdgeCast Networks
+ * [EdgeCast Networks](http://www.edgecast.com/)
  * MaxCDN
  * CDNify
  * Amazon CloudFront
