@@ -33,7 +33,7 @@ CDNPlus does not provide any CDN service. It provide only a integration with CDN
 
 **Multiple CDN roots**: If you want to use multiple CDN host, you need to check the box.
 
-**Site Root**, should remain unchanged to ``/``, unless you want only a part of your gallery to be serve by a CDN.
+**Site Root**, should remain unchanged to ``/``, unless you want only a part of your gallery to be serve by a CDN. **Not implemented yet**
 
 **CDN Domain**: Insert the CDN host you wish to use.
 
@@ -42,17 +42,16 @@ CDNPlus does not provide any CDN service. It provide only a integration with CDN
 **Apply to theme**: Will rewrite the theme resources to the CDN host, it will modify the ``*.js`` and ``*.css`` files. The specify host will be host to serve the ``*.js`` and ``*.css`` files.
 
 **File Types**: Select the file extension you want a specific host to use.
-
 For example ``*.jpg`` use ``cdn1.mydomain.com`` and ``*.png`` use ``cdn2.mydomain.com`` and ``*.mp4`` use ``cdn3.mydomain.com``.
 
-**Extra Filetypes**: If for what ever reason you file type is not list, you can always had some manually.
+**Extra Filetypes**: If for what ever reason you file type is not list, you can always had some manually as follow ``png,jpg``.
 
 The file types list is generated dynamically base on the supported file supported by your web gallery.
 
-**Ignore Files**: Use this if you want to ignore a specific path or file of your gallery.
+**Ignore Files**: Use this if you want to ignore a specific path or file of your gallery. **Not implemented yet**
 
 ## Translation
-You can help by translating the plugin in your language.
+You can help by translating the plugin in your language. Thanks to the contributors.
 It is available via the [translate tool](http://piwigo.org/translate/project.php?project=cdnplus) from piwigo.
 
 ## Support
