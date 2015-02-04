@@ -25,14 +25,15 @@ Here are some popular CDN providers that will work with CDN for Piwigo!
  * KeyCDN
 
 ## Admin panel
-CDNPlus does not provide any CDN service. It provide only a integration of CDN.
+CDNPlus does not provide any CDN service. It provide only a integration with CDN.
 
-You first need to enable the plugin before configuring your host.
-If you want to use multiple CDN host, you need to check the box.
+**Enabled CDN**: You first need to enable the plugin before configuring your host.
+
+**Multiple CDN roots**: If you want to use multiple CDN host, you need to check the box.
 
 **Site Root**, should remain unchanged to ``/``, unless you want only a part of your gallery to be serve by a CDN.
 
-**CDN Domain**, type the CDN host you wish to use.
+**CDN Domain**: Insert the CDN host you wish to use.
 
 **Keep HTTPS in urls**: If you gallery is serve via HTTPS and your CDN support HTTPS, then activate this option.
 
