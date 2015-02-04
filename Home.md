@@ -24,8 +24,8 @@ Here are some popular CDN providers that will work with CDN for Piwigo!
  * CacheFly
  * KeyCDN
 
-## Details
-CDNPlus does not provide any CDN service.
+## Admin panel
+CDNPlus does not provide any CDN service. It provide only a integration of CDN.
 
 You can select multiple CDN host (domain) for a specific set of extensions.
 
@@ -34,9 +34,8 @@ For example ``*.jpg`` use ``cdn1.mydomain.com`` and ``*.png`` use ``cdn2.mydomai
 In addition with the theme option, the specify host will be host to serve the ``*.js`` and ``*.css`` files.
 
 ## Translation
-You help by translating the plugin in your language.
-It is available via the [translate tool](http://piwigo.org/translate/project.php?project=cdnplus)
- from piwigo.
+You can help by translating the plugin in your language.
+It is available via the [translate tool](http://piwigo.org/translate/project.php?project=cdnplus) from piwigo.
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-cdnplus/issues)
