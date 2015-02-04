@@ -6,11 +6,24 @@ Feel free to edit it and contribute.
 
 This [plugin](http://piwigo.org/ext/extension_view.php?eid=788) allow easy CDN integration on your web gallery [Piwigo](http://piwigo.org) highly customize.
 
+Try out a CDN with your website to experience these benefits and more.
+Here are some popular CDN providers that will work with CDN for Joomla!
+ * EdgeCast Networks
+ * MaxCDN
+ * CDNify
+ * Amazon CloudFront
+ * CDN77
+ * CDNetworks
+ * CacheFly
+ * KeyCDN
+
+## Details
 CDNPlus does not provide any CDN service.
 
 You can select multiple CDN host (domain) for a specific set of extensions.
 For example ``*.jpg`` use ``cdn1.mydomain.com`` and ``*.png`` use ``cdn2.mydomain.com`` and ``*.mp4`` use ``cdn3.mydomain.com``.
 
+With the theme option, a specific host will be host to serve the ``*.js`` and ``*.css`` files.
 
 ## Translation
 You help by translating the plugin in your language.
