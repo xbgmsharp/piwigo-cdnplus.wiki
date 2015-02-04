@@ -1,0 +1,17 @@
+# piwigo-cdnplus
+
+This place is mean to store the documentation of the plugin [piwigo-cdnplus](http://piwigo.org/ext/extension_view.php?eid=788).
+
+Feel free to edit it and contribute.
+
+This [plugin](http://piwigo.org/ext/extension_view.php?eid=788) allow easy CDN integration on your web gallery [Piwigo](http://piwigo.org) highly customize.
+
+## Translation
+You help by translating the plugin in your language.
+It is available via the [translate tool](http://piwigo.org/translate/project.php?project=cdnplus)
+ from piwigo.
+
+## Support
+To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-cdnplus/issues)
+
+Help me improve the plugin, rate my [plugin](http://piwigo.org/ext/extension_view.php?eid=788), and if possible please send a greeting message to me ;)
