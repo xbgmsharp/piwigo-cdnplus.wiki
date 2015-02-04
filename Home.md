@@ -6,6 +6,12 @@ Feel free to edit it and contribute.
 
 This [plugin](http://piwigo.org/ext/extension_view.php?eid=788) allow easy CDN integration on your web gallery [Piwigo](http://piwigo.org) highly customize.
 
+CDNPlus does not provide any CDN service.
+
+You can select multiple CDN host (domain) for a specific set of extensions.
+For example ``*.jpg`` use ``cdn1.mydomain.com`` and ``*.png`` use ``cdn2.mydomain.com`` and ``*.mp4`` use ``cdn3.mydomain.com``.
+
+
 ## Translation
 You help by translating the plugin in your language.
 It is available via the [translate tool](http://piwigo.org/translate/project.php?project=cdnplus)
