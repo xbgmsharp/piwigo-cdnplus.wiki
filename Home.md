@@ -4,9 +4,7 @@ This place is mean to store the documentation of the plugin [piwigo-cdnplus](htt
 
 Feel free to edit it and contribute.
 
-This [plugin](http://piwigo.org/ext/extension_view.php?eid=788) allow easy CDN integration on your web gallery [Piwigo](http://piwigo.org) highly customize.
-
-CDNPlus is an plugin for Piwigo that allows an easy integration with a Content Delivery Network (CDN).
+This [plugin](http://piwigo.org/ext/extension_view.php?eid=788) allow easy Content Delivery Network (CDN) integration on your web gallery [Piwigo](http://piwigo.org).
 
 Incorporating a CDN with your website gives you several benefits, including the following:
  * Faster Page Loads - Since most of your files will be served from a much closer location to your end-users, the speed in which your page loads will be greatly increased.
@@ -32,7 +30,7 @@ CDNPlus does not provide any CDN service.
 You can select multiple CDN host (domain) for a specific set of extensions.
 For example ``*.jpg`` use ``cdn1.mydomain.com`` and ``*.png`` use ``cdn2.mydomain.com`` and ``*.mp4`` use ``cdn3.mydomain.com``.
 
-With the theme option, a specific host will be host to serve the ``*.js`` and ``*.css`` files.
+With the theme option, the specify host will be host to serve the ``*.js`` and ``*.css`` files.
 
 ## Translation
 You help by translating the plugin in your language.
