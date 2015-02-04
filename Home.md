@@ -27,11 +27,26 @@ Here are some popular CDN providers that will work with CDN for Piwigo!
 ## Admin panel
 CDNPlus does not provide any CDN service. It provide only a integration of CDN.
 
-You can select multiple CDN host (domain) for a specific set of extensions.
+You first need to enable the plugin before configuring your host.
+If you want to use multiple CDN host, you need to check the box.
+
+**Site Root**, should remain unchanged to ``/``, unless you want only a part of your gallery to be serve by a CDN.
+
+**CDN Domain**, type the CDN host you wish to use.
+
+**Keep HTTPS in urls**: If you gallery is serve via HTTPS and your CDN support HTTPS, then activate this option.
+
+**Apply to theme**: Will rewrite the theme resources to the CDN host, it will modify the ``*.js`` and ``*.css`` files. The specify host will be host to serve the ``*.js`` and ``*.css`` files.
+
+**File Types**: Select the file extension you want a specific host to use.
 
 For example ``*.jpg`` use ``cdn1.mydomain.com`` and ``*.png`` use ``cdn2.mydomain.com`` and ``*.mp4`` use ``cdn3.mydomain.com``.
 
-In addition with the theme option, the specify host will be host to serve the ``*.js`` and ``*.css`` files.
+**Extra Filetypes**: If for what ever reason you file type is not list, you can always had some manually.
+
+The file types list is generated dynamically base on the supported file supported by your web gallery.
+
+**Ignore Files**: Use this if you want to ignore a specific path or file of your gallery.
 
 ## Translation
 You can help by translating the plugin in your language.
