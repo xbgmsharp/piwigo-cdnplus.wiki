@@ -39,14 +39,14 @@ CDNPlus does not provide any CDN service. It provide only a integration with CDN
 
 **Keep HTTPS in urls**: If you gallery is serve via HTTPS and your CDN support HTTPS, then activate this option.
 
-**Apply to theme**: Will rewrite the theme resources to the CDN host, it will modify the ``*.js`` and ``*.css`` files. The specify host will be host to serve the ``*.js`` and ``*.css`` files.
+**Apply to theme**: Will rewrite the theme resources to the CDN host, it will modify the ``*.js`` and ``*.css`` files. The specify host will be use to serve the ``*.js`` and ``*.css`` files.
 
 **File Types**: Select the file extension you want a specific host to use.
 For example ``*.jpg`` use ``cdn1.mydomain.com`` and ``*.png`` use ``cdn2.mydomain.com`` and ``*.mp4`` use ``cdn3.mydomain.com``.
 
-**Extra Filetypes**: If for what ever reason you file type is not list, you can always had some manually as follow ``png,jpg``.
+**Extra Filetypes**: If for what ever reason your file type is not list, you can always had some manually as follow ``png,jpg``.
 
-The file types list is generated dynamically base on the supported file supported by your web gallery.
+The file types list is generated dynamically base on the supported file type supported by your activated plugins and the web gallery.
 
 **Ignore Files**: Use this if you want to ignore a specific path or file of your gallery. **Not implemented yet**
 
